@@ -1,0 +1,12 @@
+django
+pandas
+numpy
+requests
+matplotlib
+openpyxl
+python-docx
+pymupdf
+python-dotenv
+sqlalchemy
+pymysql
+cryptography
